@@ -1,4 +1,4 @@
-Fetch Top 5 newspaper articles by categories. + Link to article
+Fetch Top 5 newspaper articles by categories + Link to article.
 
 Example: sport, cinemas, politics, etc.
 
